@@ -185,4 +185,4 @@ Distribuído sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para obte
 
 ***
 
-© 2026 TAVARDT. Todos os direitos reservados.
+© 2027 TAVARDT. Todos os direitos reservados.
